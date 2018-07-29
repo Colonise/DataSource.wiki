@@ -1,1 +1,1 @@
-[DataSource](https://github.com/Colonise/DataSource)
+_Documentation for the [DataSource](https://github.com/Colonise/DataSource) library._
