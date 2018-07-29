@@ -2,7 +2,7 @@ Welcome to the DataSource wiki!
 
 ## Table of Contents
 
-- [Data Sources](https://github.com/Colonise/DataSource/wiki/DataSources)
+- [Data Sources](https://github.com/Colonise/DataSource/wiki/Data-Sources)
   - [DataSource](https://github.com/Colonise/DataSource/wiki/DataSource)
   - [TableDataSource](https://github.com/Colonise/DataSource/wiki/TableDataSource)
 - [Processors](https://github.com/Colonise/DataSource/wiki/Processors)
