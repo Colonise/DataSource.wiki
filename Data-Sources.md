@@ -8,10 +8,10 @@ Data Sources accept input data, and output cloned data that has been processed w
 
 The base class for creating Data Sources.
 
-[read about the DataSource class](https://github.com/Colonise/DataSource/wiki/DataSource)
+Learn more about the DataSource class on its [wiki page](https://github.com/Colonise/DataSource/wiki/DataSource) or [source code](https://github.com/Colonise/DataSource/blob/master/src/data-source.ts).
 
 ## TableDataSource
 
 The extended class for creating Data Sources for Tables.
 
-[read about the TableDataSource class](https://github.com/Colonise/DataSource/wiki/TableDataSource)
+Learn more about the TableDataSource class on its [wiki page](https://github.com/Colonise/DataSource/wiki/TableDataSource) or [source code](https://github.com/Colonise/DataSource/blob/master/src/table-data-source.ts).
